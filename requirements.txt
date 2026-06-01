@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+yt-dlp
+beautifulsoup4
+requests
+facebook-scraper
